@@ -22,4 +22,4 @@
 ### Big tasks
 - clean-up indentation and trailing spaces
 - code refactoring, especially for the oldest parts of the code which date of more than 2 years ago (my coding style and specific Magento practices have changed so much since then)
-- more code refactoring for the editor too, wish it could be as "clean" as custom columns (assuming they are :)
+- more code refactoring for the editor too
