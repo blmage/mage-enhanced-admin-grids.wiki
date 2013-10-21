@@ -2,15 +2,15 @@
 - answer to the last late PMs / questions on the Magent Connect (there is still quite a bit)
 
 ### Upcoming tasks
-- fix for Web Services grids (some seem to still be affected by the `RID` registry bug)
-- small review of product reviews grid editor (changing state seems to not be completely working)
+- fix for Web Services grids (some seem to still be affected by the `RID` registry bug) __*__
+- small review of product reviews grid editor (changing state seems to not be completely working) __*__
 - small review of products grid editor (for boolean fields, eg)
 
 ### Upcoming features
+- new customization options for each grid (pinnable actions block, custom pagination values, etc.) __*__
+- apply orders grid custom columns to invoices / shipments / creditmemos grids __*__
 - new custom columns for sales grids (tracking number, etc.) 
-- apply orders grid custom columns to invoices / shipments / creditmemos grids
 - advanced filters for text columns
-- add ability to define own limits for each grid
 
 ### Ideas
 - provide a simple system to allow adding mass-actions (blocks) to any grid
@@ -23,3 +23,5 @@
 - clean-up indentation and trailing spaces
 - code refactoring, especially for the oldest parts of the code which date of more than 2 years ago (my coding style and specific Magento practices have changed so much since then)
 - more code refactoring for the editor too
+
+__*__ Steps before the next release on the Magento Connect
