@@ -9,12 +9,13 @@
 
 ### Upcoming features
 - new customization options for each grid (pinnable actions block, custom pagination values, etc.) __*__
+- alternative to `eval()` (should not be required at all anymore while remaining available) __*__
 - above customization options per grid
 - if possible, apply custom columns from the base sales grids (invoices, shipments, creditmemos) to their order view versions
 - new custom columns for sales grids (tracking number, etc.) 
 - orders stats columns for products grid
 - advanced filters for text columns
-- new column renderer : EU country __*__
+- new column renderer : EU country
 
 ### Ideas
 - provide a simple system to allow adding mass-actions (blocks) to any grid
