@@ -1,5 +1,6 @@
 ### Current task
-- answer to the last late PMs / questions on the Magent Connect (there is still quite a bit)
+- preparation of the latest big commit before the official 0.8.9 release
+- _answer to the last late PMs / questions on the Magent Connect (there is still quite a bit)_ (**paused until the next release on the Magento Connect**)
 
 ### Upcoming tasks
 - fix for Web Services grids (some seem to still be affected by the `RID` registry bug) __*__
