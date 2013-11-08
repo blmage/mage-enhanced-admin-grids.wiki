@@ -1,5 +1,5 @@
 ### Current task
-- preparation of the latest big commit before the official 0.8.9 release
+- preparation of the latest big commit before the "official" 0.8.9 release
 - _answer to the last late PMs / questions on the Magento Connect (there is still quite a bit)_ (**paused until the next release on the Magento Connect**)
 
 ### Upcoming tasks
