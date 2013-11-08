@@ -16,7 +16,7 @@
 - new custom columns for sales grids (tracking number, etc.) 
 - orders stats columns for products grid
 - advanced filters for text columns
-- new column renderer : EU country
+- new column renderer : EU country __*__
 
 ### Ideas
 - provide a simple system to allow adding mass-actions (blocks) to any grid
