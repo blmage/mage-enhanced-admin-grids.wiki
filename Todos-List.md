@@ -7,6 +7,7 @@
 - small review of product reviews grid editor (changing state seems to not be completely working) __*__
 - some refactoring in the admin configuration __*__
 - small review of products grid editor (for boolean fields, eg)
+- check what's possible to do for spaces between elements, that aren't displayed anymore when grids are reloaded via Ajax
 
 ### Upcoming features
 - new customization options for each grid (pinnable actions block, custom pagination values, etc.) __*__
@@ -16,7 +17,6 @@
 - new custom columns for sales grids (tracking number, etc.) 
 - orders stats columns for products grid
 - advanced filters for text columns
-- new column renderer : EU country __*__
 
 ### Ideas
 - provide a simple system to allow adding mass-actions (blocks) to any grid
