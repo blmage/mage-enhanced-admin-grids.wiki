@@ -20,6 +20,7 @@
 
 ### Ideas
 - provide a simple system to allow adding mass-actions (blocks) to any grid
+- provide a simple system to allow applying grid types to some other grids than the ones that are currently "hard-coded" in their `isAppliableToGrid()` definition (_potential problems with backwards compatibility_)
 
 ### Big features (hopefully coming later, but will require more development)
 - profiles system
