@@ -4,7 +4,7 @@
 
 ### Upcoming tasks
 - fix for Web Services grids (some seem to still be affected by the `RID` registry bug) __*__
-- small review of product reviews grid editor (changing state seems to not be completely working) __*__
+- small review of product reviews grid editor (changing state seems to not be completely working: summary is not updated) __*__
 - some refactoring in the admin configuration __*__
 - small review of products grid editor (for boolean fields, eg)
 - check what's possible to do for spaces between elements, that aren't displayed anymore when grids are reloaded via Ajax
