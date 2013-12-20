@@ -8,6 +8,7 @@
 - some refactoring in the admin configuration __*__
 - small review of products grid editor (for boolean fields, eg)
 - check what's possible to do for spaces between elements, that aren't displayed anymore when grids are reloaded via Ajax
+- check "Date + Time" column renderer, that seems to filter on time by default whereas it should not
 
 ### Upcoming features
 - new customization options for each grid (pinnable actions block, custom pagination values, etc.) __*__
