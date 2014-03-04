@@ -11,11 +11,11 @@
 
 ### Upcoming features
 - customization options at grid-level
+- review and refine permissions ("Manage Custom Grids" is way too monolithic)
 - if possible, apply custom columns from the base sales grids (invoices, shipments, creditmemos) to their order view versions
 - new custom columns for sales grids (tracking number, etc.) 
 - orders stats columns for products grid
 - advanced filters for text columns
-- refined permissions ("Manage Custom Grids" is way too monolithic)
 
 ### Ideas
 - provide a simple system to allow adding mass-actions (blocks) to any grid
