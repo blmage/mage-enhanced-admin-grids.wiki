@@ -15,7 +15,7 @@
 - new custom columns for sales grids (tracking number, etc.) 
 - orders stats columns for products grid
 - advanced filters for text columns
-- refined permissions
+- refined permissions ("Manage Custom Grids" is way too monolithic)
 
 ### Ideas
 - provide a simple system to allow adding mass-actions (blocks) to any grid
