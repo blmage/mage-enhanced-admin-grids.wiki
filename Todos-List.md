@@ -1,5 +1,5 @@
 ### Current task
-- _answer to the last late PMs / questions on the Magento Connect (there is still quite a bit)_
+- _answer to the last late PMs / questions on the Magento Connect (there is still quite a bit) (paused until next release)_
 - push the 0.8.9 version to the Magento Connect
 
 ### Upcoming tasks
