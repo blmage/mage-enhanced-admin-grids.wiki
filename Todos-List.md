@@ -1,5 +1,5 @@
 ### Current task
-- _answer to the last late PMs / questions on the Magento Connect (there is still quite a bit) (paused until next release)_
+- _answer to the last late PMs / questions on the Magento Connect (there is still quite a bit) **(paused until next release)**_
 - push the 0.8.9 version to the Magento Connect
 
 ### Upcoming tasks
@@ -22,7 +22,7 @@
 - provide a simple system to allow applying grid types to some other grids than the ones that are currently "hard-coded" in their `isAppliableToGrid()` definition (_potential problems with backwards compatibility_)
 
 ### Big features (hopefully coming later, but will require more development)
-- profiles system
+- profiles system **(started while waiting for the next release)**
 - editable custom columns (= editable quantity fields)
 - documentation :)
 
