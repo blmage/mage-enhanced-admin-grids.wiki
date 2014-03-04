@@ -15,6 +15,7 @@
 - new custom columns for sales grids (tracking number, etc.) 
 - orders stats columns for products grid
 - advanced filters for text columns
+- refined permissions
 
 ### Ideas
 - provide a simple system to allow adding mass-actions (blocks) to any grid
@@ -23,8 +24,9 @@
 ### Big features (hopefully coming later, but will require more development)
 - profiles system
 - editable custom columns (= editable quantity fields)
+- documentation :)
 
 ### Big tasks
 - clean-up indentation and trailing spaces
 - code refactoring, especially for the oldest parts of the code which date of more than 2 years ago (my coding style and specific Magento practices have changed so much since then)
-- more code refactoring for the editor too
+- more code refactoring for the editor too (at least move it in a dedicated class)
