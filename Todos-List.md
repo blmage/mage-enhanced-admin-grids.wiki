@@ -1,5 +1,5 @@
 ### Current task
-- _answer to the last late PMs / questions on the Magento Connect (there is still quite a bit) **(paused until next release)**_
+- answer to the last late PMs / questions on the Magento Connect (there is still quite a bit) **(paused until next release)**
 - push the 0.8.9 version to the Magento Connect
 
 ### Upcoming tasks
@@ -24,7 +24,7 @@
 ### Big features (hopefully coming later, but will require more development)
 - profiles system **(started while waiting for the next release)**
 - editable custom columns (= editable quantity fields)
-- documentation :)
+- documentation :) _(any help is more than welcome on this one)_
 
 ### Big tasks
 - clean-up indentation and trailing spaces
