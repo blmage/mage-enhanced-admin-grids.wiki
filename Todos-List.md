@@ -28,5 +28,5 @@
 
 ### Big tasks
 - clean-up indentation and trailing spaces
-- code refactoring, especially for the oldest parts of the code which date of more than 2 years ago (my coding style and specific Magento practices have changed so much since then)
-- more code refactoring for the editor too (at least move it in a dedicated class)
+- code refactoring, especially for the oldest parts of the code which date of more than 2 years ago (improve consistency and cleanliness, make use of specific Magento practices, etc.)
+- more code refactoring for the editor too (at least, move it in a dedicated class)
