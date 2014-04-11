@@ -30,3 +30,4 @@
 - clean-up indentation and trailing spaces
 - code refactoring, especially for the oldest parts of the code which date of more than 2 years ago (improve consistency and cleanliness, make use of specific Magento practices, etc.)
 - more code refactoring for the editor too (at least, move it in a dedicated class)
+- clean-up / improve the JS code
